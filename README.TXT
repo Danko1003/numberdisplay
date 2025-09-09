@@ -81,15 +81,16 @@ call the object's methods, such as increment and setValue.
 
 
 
-18- 
+18- No, it is a 3 digit String
 
 
 
-19-
+19- Yes there is one, if you type value + "hello" it will print valuehello if it is "hello" + value it will print hellovalue
 
 
 
-20-
+20-12cat
+   cat39(only does addition at start unless you put it like this: "cat" + (3 + 9) 
 
 
 
