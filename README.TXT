@@ -12,7 +12,7 @@ It is discussed in chapter 3.
 To use this project, create an instance of class NumberDisplay. Then inspect this 
 instance and leave the inspector window open. With the inspector window open, 
 call the object's methods, such as increment and setValue.
-(x means not written answer needed)
+(x means no written answer needed)
 1-x
 
 
@@ -52,35 +52,36 @@ call the object's methods, such as increment and setValue.
 10-Error: non-static method getValue() cannot be referenced from a static context
  It is because we are calling the class instead of the object.
 
-11-
+ 
+11-Error: '.class' expected
+    It is because we are giving a type to integer 5, we should instead just do display.setValue(5);
+
+
+12-The major difference is that instead of being set to 0 immediatly after reaching the rollover number, it will set to if the value is over the rollover limit.
 
 
 
-12-
+13-replacementvalue
 
 
 
-13-
+14-limit
 
 
 
-14-
+15-!false,(34 != 33) && ! false,
 
 
 
-15-
+16- a == b
 
 
 
-16-
+17- XOR: a != b
 
 
 
-17-
-
-
-
-18-
+18- 
 
 
 
